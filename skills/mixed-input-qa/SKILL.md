@@ -1,6 +1,7 @@
 ---
 name: mixed-input-qa
 description: "Test pointer, touch and keyboard interactions that share a control. Use for drag conflicts, stale focus, click-through and duplicate actions. 觸控、滑鼠及鍵盤交叉測試。"
+license: MIT
 ---
 
 # Follow one gesture through the interface

@@ -40,3 +40,5 @@ You can also copy a single folder under [skills](skills/) into your project's `.
 Four skills contain Markdown only. The fifth includes an optional [Python 3.10+ file comparison script](skills/verify-release-artifact/scripts/compare.py). It reads two files you specify and logs their sizes and SHA-256 digests locally. The script has no network calls or external packages. The installer uses the network. The agent runs with the permissions you give it.
 
 All examples are fictional. The worked results illustrate the method. They are separate from any tests on your own build.
+
+[MIT License](LICENSE) © 2026 Syed Wasi Shah

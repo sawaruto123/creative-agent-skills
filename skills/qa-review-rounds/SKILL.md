@@ -1,6 +1,7 @@
 ---
 name: qa-review-rounds
 description: "Plan a product review, retest reported issues and track regressions across builds. Use when several findings need stable IDs and reproducible evidence. 多輪驗收及回歸測試。"
+license: MIT
 ---
 
 # Keep a review log across builds

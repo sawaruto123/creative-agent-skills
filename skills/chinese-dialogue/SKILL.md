@@ -1,6 +1,7 @@
 ---
 name: chinese-dialogue
 description: "Edit Chinese dialogue for a script, comic or game. Use when lines sound translated, voices blend together or a reply misses the previous line. 支援粵語及書面中文對白。"
+license: MIT
 ---
 
 # Read the scene aloud

@@ -1,6 +1,7 @@
 ---
 name: video-pacing
 description: "Review a rough cut, shot list or timed transcript for rhythm, pauses and sound bridges. Use for film scenes, shorts and spoken edits. 剪接節奏與聲畫銜接。"
+license: MIT
 ---
 
 # Give the cut a listening pass

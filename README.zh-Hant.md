@@ -30,3 +30,5 @@ npx skills@1.12.2 add sawaruto123/creative-agent-skills --skill chinese-dialogue
 想自己揀技能可以執行 `npx skills add sawaruto123/creative-agent-skills`。亦可以直接將其中一個技能資料夾連同例子複製到專案嘅 `.agents/skills/`，再開新對話，叫助手用技能名處理你嘅素材。
 
 技能主體以英文撰寫，附繁中提示。前四個只有 Markdown。交付驗收另附可選用嘅 [Python 3.10+ 比對工具](skills/verify-release-artifact/scripts/compare.py)，只讀取指定兩份檔案，喺本機列出大小同 SHA-256，無需第三方套件。安裝工具需要連網，助手可以用到嘅權限就視乎你嘅設定。
+
+[MIT License](LICENSE) © 2026 Syed Wasi Shah

@@ -1,6 +1,7 @@
 ---
 name: verify-release-artifact
 description: "Compare an approved file with a delivered copy and separate byte identity from installation or playback. Use for stale downloads, exports and release checks. 比對交付檔案及驗收版本。"
+license: MIT
 ---
 
 # Check what arrived
