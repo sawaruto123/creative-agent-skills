@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">Creative Agent Skills by Syed Wasi Shah. A clapperboard and a pencil on graph paper.</title>
+<defs>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#ded5be" fill="none"/></pattern>
+ <pattern id="stripe" width="66" height="42" patternUnits="userSpaceOnUse"><path fill="#fff5db" d="M0 42 32 0H61L29 42Z"/></pattern>
+</defs>
+<path fill="#faf2db" d="M0 0H1200V340H0Z"/>
+<path fill="url(#grid)" d="M0 0H1200V340H0Z"/>
+<g fill="#291849" font-family="DejaVu Sans,Arial,sans-serif">
+<text x="54" y="58" font-family="monospace" font-size="21" letter-spacing="3">SYED WASI SHAH   /   HK</text>
+<g font-size="103" font-weight="900" letter-spacing="-6">
+<text x="46" y="164">Creative</text><text x="46" y="267">Agent Skills</text>
+</g></g>
+<g fill="none" stroke="#e64b20" stroke-linecap="round" stroke-width="7">
+<path d="M370 291Q490 278 666 287Q563 287 501 299"/>
+<path d="M478 102l20 -28m-7 47 37 -9m-45 26 24 11"/>
+</g>
+<g transform="translate(805 145) rotate(7)" stroke="#291849" stroke-linejoin="round" stroke-width="6">
+<path fill="#ffa254" d="M10 15H298V163H10Z"/>
+<path fill="#291849" d="M0 0H286V149H0Z"/>
+<path fill="url(#stripe)" d="M0 0H286V42H0Z"/>
+<g transform="rotate(-24)">
+<path fill="#291849" d="M0 0V-42H286V0Z"/>
+<path fill="url(#stripe)" d="M0 0V-42H286V0Z"/>
+</g>
+<circle fill="#ff8643" cx="12" cy="0" r="13"/>
+<path stroke="#faf2db" stroke-width="3" d="M20 97H261M173 57V132"/>
+<path stroke="#ff8643" stroke-linecap="round" fill="none" d="M201 91l15 16 31-37"/>
+<path fill="#faf2db" d="M47 58l35 17-35 15Z"/>
+</g>
+<g transform="translate(685 265) rotate(-63)" stroke="#291849" stroke-width="5" stroke-linejoin="round">
+<path fill="#ff914e" d="M0 0 48-18H207V18H48Z"/>
+<path fill="#fff5db" d="M0 0 48-18 54-7 44 0 54 7 48 18Z"/>
+<path fill="#291849" d="M0 0 18-7V7Z"/>
+<path d="M54 7H168M54-7H168M168-18V18M178-18V18"/>
+</g>
+</svg>
